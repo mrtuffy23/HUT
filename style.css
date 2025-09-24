@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fceabb, #f8b195);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+    transform: scale(0.8);
+    opacity: 0;
+    animation: fadeInScale 1s forwards;
+}
+
+@keyframes fadeInScale {
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.main-title {
+    font-family: 'Pacifico', cursive;
+    font-size: 3em;
+    color: #e84a5f;
+    text-shadow: 2px 2px #fff;
+    animation: textPop 1.5s ease-out forwards;
+}
+
+@keyframes textPop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.message-box {
+    background-color: #fcf4f5;
+    border: 2px solid #e84a5f;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.message-text {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.signature {
+    margin-top: 20px;
+    font-style: italic;
+    color: #777;
+    font-size: 0.9em;
+}
+
+.visuals {
+    margin: 20px 0;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.gif-animation {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.music-player {
+    margin-top: 30px;
+}
+
+audio {
+    width: 100%;
+    max-width: 300px;
+}
